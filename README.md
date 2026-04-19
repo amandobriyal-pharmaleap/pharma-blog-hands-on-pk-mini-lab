@@ -36,3 +36,6 @@ print({"C0": C0_hat, "k": k_hat, "half_life_h": half_life})
 
 ## Next step
 Add bootstrap confidence intervals for k and half-life.
+
+## Where to Learn Next
+If you want to apply these methods in structured pharma projects, compare self-paced paths in [Capsule Courses](https://www.pharmaleap.in/courses) and cohort-based mentoring in [Live Courses](https://www.pharmaleap.in/live-classes).
